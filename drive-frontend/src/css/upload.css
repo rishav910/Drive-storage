@@ -1,0 +1,99 @@
+/* 📁 Upload Page Styling - Modern Drive Look */
+
+body {
+  background: linear-gradient(135deg, #f0f3f7, #ffffff);
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.upload-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  padding: 2rem;
+}
+
+.upload-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 3rem;
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.upload-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.upload-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.upload-subtitle {
+  color: #777;
+  margin: 10px 0 25px;
+}
+
+.highlight {
+  color: #007bff;
+  font-weight: 600;
+}
+
+.file-input-container {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.file-input {
+  display: none;
+}
+
+.file-label {
+  display: block;
+  background: #f8f9fa;
+  color: #555;
+  border: 2px dashed #007bff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.file-label:hover {
+  background: #007bff;
+  color: white;
+  border-color: #0056b3;
+}
+
+.file-label i {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.upload-btn {
+  width: 100%;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 0.75rem;
+}
+
+.upload-message {
+  font-size: 1rem;
+  color: #333;
+  font-weight: 500;
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 0.75rem;
+}
+
+.upload-message:empty {
+  display: none;
+}

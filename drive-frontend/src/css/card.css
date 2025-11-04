@@ -1,0 +1,112 @@
+.file-card {
+  position: relative;
+  background: #fff;
+  border-radius: 15px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  height: 300px;
+  width: 220px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.file-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Constant thumbnail space */
+.thumbnail-container {
+  width: 100%;
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.file-thumbnail {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.file-icon.large {
+  font-size: 3rem;
+  color: #007bff;
+}
+
+.file-name {
+  font-weight: 600;
+  color: #333;
+  margin: 0.5rem 0 0.2rem;
+  word-break: break-word;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.file-size,
+.file-date {
+  color: #777;
+  font-size: 0.85rem;
+  margin: 0;
+  text-align: center;
+}
+
+/* 📌 Menu button (3 dots) */
+.menu-container {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #555;
+  padding: 5px;
+  border-radius: 5px;
+  transition: background 0.2s;
+}
+
+.menu-btn:hover {
+  background: #f0f0f0;
+}
+
+/* 📂 Dropdown menu */
+.menu-dropdown {
+  position: absolute;
+  top: 30px;
+  right: 5px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  width: 130px;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-dropdown button {
+  background: none;
+  border: none;
+  padding: 8px 10px;
+  text-align: left;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.menu-dropdown button:hover {
+  background: #f7f7f7;
+}

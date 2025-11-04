@@ -1,0 +1,79 @@
+/* 🌤️ Elegant Dashboard Look */
+
+body {
+  background: linear-gradient(135deg, #ece9e6, #ffffff);
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  padding: 2rem;
+}
+
+.welcome-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 3rem;
+  max-width: 900px;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.welcome-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.highlight {
+  color: #007bff;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  margin: 1rem 0 2rem;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.feature-card {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 1.5rem;
+  flex: 1 1 250px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+  background: #007bff;
+  color: white;
+  transform: translateY(-5px);
+}
+
+.feature-icon {
+  font-size: 2rem;
+  color: #007bff;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+.feature-card:hover .feature-icon {
+  color: white;
+}
